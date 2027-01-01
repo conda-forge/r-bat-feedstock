@@ -12,7 +12,7 @@ source:
   sha256: 9cc987b25c0a700ff6123a34d6d11d7faacf1b093105eea572d3fc8af684f117
 
 build:
-  number: 0
+  number: 1
   skip:
     - win
   script:
@@ -54,7 +54,8 @@ tests:
   - script:
       - Rscript -e "library('BAT')"
 about:
-  summary: Includes algorithms to assess alpha and beta diversity in all their dimensions (taxonomic, phylogenetic and functional). It allows performing a number of analyses based on species identities/abundances, phylogenetic/functional distances, trees, convex-hulls or kernel density n-dimensional hypervolumes depicting species relationships. Cardoso et al. (2015) <doi:10.1111/2041-210X.12310>.
+  summary: Includes algorithms to assess alpha and beta diversity in all their dimensions (taxonomic, phylogenetic and functional). It allows performing a number of analyses based on species identities/abundances, phylogenetic/functional distances, trees, convex-hulls or kernel density n-dimensional hypervolumes 
+    depicting species relationships. Cardoso et al. (2015) <doi:10.1111/2041-210X.12310>.
   license: GPL-3.0-only
   license_file:
     - LICENSE
